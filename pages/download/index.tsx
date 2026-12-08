@@ -153,6 +153,15 @@ export default function Download() {
                 No installation needed. Just extract the archive and open the
                 shortcut in the extracted folder.
               </p>
+
+              <h3>If Orange fails to start</h3>
+
+              <p>
+                If Orange will not start, <b>Smart App Control</b> may be blocking it.
+                Turn it off as described in <a href="https://support.microsoft.com/windows/smart-app-control-faq-285ea03d-fa88-4d56-882e-6698afdb7003">Microsoft&#39;s Smart App Control FAQ</a>.
+                For more info, see <a href="https://github.com/biolab/orange3/issues/7371">GitHub issue #7371.</a>
+              </p>
+
             </div>
 
             <div>
